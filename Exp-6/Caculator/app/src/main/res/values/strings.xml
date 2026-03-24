@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="designed_by_label">Designed by</string>
+    <string name="name">SHUBHAM RAJ</string>
+    <string name="hint_num1">Enter First Number</string>
+    <string name="hint_num2">Enter Second Number</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="clear">Clear</string>
+    <string name="result_prefix">Result: %1$d</string>
+    <string name="kiit_logo_desc">KIIT Logo</string>
+    <string name="error_empty">Please enter both numbers</string>
+    <string name="error_div_zero">Cannot divide by zero</string>
+    <string name="error_invalid">Invalid input</string>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sleep Tracker</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="reset">Reset</string>
+    <string name="settings">Settings</string>
+    <string name="not_tracking">Not Tracking</string>
+    <string name="falling_asleep">Stage: Falling Asleep</string>
+    <string name="light_sleep">Stage: Light Sleep</string>
+    <string name="deep_sleep">Stage: Deep Sleep</string>
+    <string name="tracking_stopped">Tracking Stopped</string>
+    <string name="avg_sleep_format">Avg. Sleep: %1$dh %2$dm (%3$d logs)</string>
+    <string name="avg_sleep_empty">Avg. Sleep: 0h 0m</string>
+    <string name="goal_duration_format">Goal Duration: %1$dh %2$dm</string>
+    <string name="goal_not_set">Goal: Not Set</string>
+    <string name="less_than_goal">You slept %1$dh %2$dm less than your goal</string>
+    <string name="more_than_goal">You slept %1$dh %2$dm more than your goal</string>
+    <string name="invalid_goal">Enter valid bedtime goal</string>
+    <string name="user_info">SHUBHAM RAJ\n2330406</string>
+</resources>
